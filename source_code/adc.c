@@ -1,8 +1,8 @@
-#include <LPC214x.h>
+#include <LPC214x.h>      // Include LPC2148 register definitions.
 
-#include "types.h"
-#include "adc.h"
-#include "adc_defines.h"
+#include "types.h"       // Include user-defined data types.
+#include "adc.h"         // Include ADC functions.
+#include "adc_defines.h" // Include ADC channel definitions.
 
 
 // Initialize ADC peripheral
