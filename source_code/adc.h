@@ -1,7 +1,7 @@
 #ifndef ADC_H
 #define ADC_H
 
-#include "types.h"
+#include "types.h"    // Include user-defined data types.
 
 // Initialize ADC peripheral
 void Init_ADC(void);
