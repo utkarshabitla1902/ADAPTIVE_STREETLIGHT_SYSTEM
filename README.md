@@ -116,12 +116,11 @@ LCD and keypad pin mappings will be documented after final verification.
 
 ## 📁 10. Repository Contents
 
-- `source_code/` – Embedded C source and header files.
-- `hardware/` – Circuit diagram and connection details.
-- `docs/` – System architecture and project documentation.
-- `images/` – Actual project photographs.
-- `videos/` – Project demonstration video.
-
+- [source_code/](source_code/) – Embedded C source and header files.
+- [hardware/](hardware/) – Circuit diagrams and hardware connections.
+- [docs/](docs/) – System architecture and project documentation.
+- [images/](images/) – Actual project photographs.
+- [videos/](videos/) – Project demonstration video.
 ## 🧪 11. Testing and Validation
 
 The following test cases will be documented with actual observations:
