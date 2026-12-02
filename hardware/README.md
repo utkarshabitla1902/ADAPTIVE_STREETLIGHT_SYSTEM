@@ -10,7 +10,7 @@ This folder contains the hardware design and connection details of the Adaptive 
 
 3. **Circuit Diagram**
 
-   ![Adaptive Streetlight System Circuit Diagram](circuit_diagram.png)
+   ![Adaptive Streetlight System Circuit Diagram](./circuit_diagram.png)
 
 ## Hardware Overview
 
