@@ -1,7 +1,15 @@
 # Hardware Documentation
 
-This folder contains the hardware-related documentation of the Adaptive Streetlight System.
+This folder contains the hardware design and connection details of the Adaptive Streetlight System.
 
-- Hardware connections and LPC2148 pin configuration
-- Component details
-- Circuit diagram
+## Documentation
+
+1. **[Component Details](component_details.md)** – Description of the hardware components used in the project.
+
+2. **[Hardware Connections and Pin Configuration](hardware_connections.md)** – LPC2148 peripheral connections and pin assignments, including the pin connection diagram.
+
+3. **[Circuit Diagram](circuit_diagram.png)** – Circuit diagram showing the electrical connections between the microcontroller and its peripherals.
+
+## Hardware Overview
+
+The system is built around the LPC2148 ARM7 development board, using its internal ADC and RTC peripherals along with an LDR sensor, LCD, keypad, buzzer and streetlight control circuit.
