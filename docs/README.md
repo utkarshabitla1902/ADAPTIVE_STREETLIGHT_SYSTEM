@@ -12,8 +12,6 @@ This folder contains the technical documentation of the Adaptive Streetlight Sys
 
 4. **[Testing and Results](testing_and_results.md)** – Testing procedures, functional test cases and observations.
 
-5. **Project Report** – Complete project report in PDF format.
-
 ## Purpose
 
 These documents provide information about the project design, operation, configuration and testing.
