@@ -8,7 +8,7 @@ This folder contains the hardware design and connection details of the Adaptive 
 
 2. **[Hardware Connections and Pin Configuration](hardware_connections.md)** – LPC2148 peripheral connections and pin assignments, including the pin connection diagram.
 
-3. **Circuit Diagram** – Circuit diagram showing the electrical connections between the microcontroller and its peripherals.
+3. **Circuit Diagram**
 
    ![Adaptive Streetlight System Circuit Diagram](circuit_diagram.png)
 
