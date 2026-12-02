@@ -50,3 +50,8 @@ LPC2148 ARM7 Development Board is the main controller.
 ## 8. Real-Time Clock
 The LPC2148 internal RTC peripheral is used to maintain
 the current time and date for scheduled streetlight control.
+
+## Pin Connection Diagram
+
+![LPC2148 Pin Connections](pin_connections.png)
+
