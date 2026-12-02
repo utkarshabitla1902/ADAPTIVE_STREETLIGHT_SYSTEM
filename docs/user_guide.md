@@ -41,10 +41,12 @@ The available configuration options include:
 
 Follow the prompts displayed on the LCD to enter the required values.
 
-How to enter a setting:
  -Enter the required digits using the numeric keys.
+ 
  -Press * to delete the last digit if you make a mistake.
- -After entering all required digits, the LCD displays the save/cancel          instructions.
+ 
+ -After entering all required digits, the LCD displays the save/cancel instructions.
+ 
  -Press # to save or C to cancel.
 
 ### 5. Display Information
