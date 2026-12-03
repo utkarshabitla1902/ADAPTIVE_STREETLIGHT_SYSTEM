@@ -167,56 +167,111 @@ static u32 ConvertDigits(u8 *digits, u8 count)
 
     return value; // Return the result to the calling function.
 }
-
-// Read exactly two numeric digits, for example an hour or minute value.
-// Returns 1 when both digits are entered and 0 when cancelled.
+// Function to read two digits for an RTC field.
+// The next field is displayed only after the user presses a confirmation key.
 static u8 ReadTwoDigits(u8 *digits, const char *title)
 {
-    u8 count = 0; // Declare the variable or function-related item used by this routine.
-    u8 key; // Declare the variable or function-related item used by this routine.
-    u8 i; // Declare the variable or function-related item used by this routine.
+    // Variable to count the number of digits entered by the user.
+    u8 count = 0;
 
+    // Variable to store the key pressed on the keypad.
+    u8 key;
+
+    // Loop counter used to display the entered digits.
+    u8 i;
+
+    // Repeat until the user completes the field or cancels the operation.
     while(1)
     {
-        CmdLCD(CLEAR_LCD); // Send this command to control the LCD display position or state.
-        CmdLCD(GOTO_LINE1_POS0); // Send this command to control the LCD display position or state.
-        StrLCD(title); // Display the specified text on the LCD.
+        // Clear the LCD before displaying the current field.
+        CmdLCD(CLEAR_LCD);
 
-        CmdLCD(GOTO_LINE2_POS0); // Send this command to control the LCD display position or state.
+        // Move the LCD cursor to the first line, first position.
+        CmdLCD(GOTO_LINE1_POS0);
 
+        // Display the title of the current RTC field.
+        StrLCD(title);
+
+        // Move the LCD cursor to the second line, first position.
+        CmdLCD(GOTO_LINE2_POS0);
+
+        // Display two positions for the two-digit input.
         for(i = 0; i < 2; i++)
         {
+            // Check whether a digit has been entered at this position.
             if(i < count)
-                CharLCD(digits[i]); // Display this character on the LCD.
+            {
+                // Display the digit already entered by the user.
+                CharLCD(digits[i]);
+            }
             else
-                CharLCD('_'); // Display this character on the LCD.
+            {
+                // Display an underscore for an empty position.
+                CharLCD('_');
+            }
         }
 
-        if(count == 2)
-            return 1; // Return the result to the calling function.
+        // Wait for the user to press a key on the keypad.
+        key = KeyScan();
 
-        key = KeyScan(); // Store or update the value required by the current operation.
-        WaitKeyRelease(); // Wait for the keypad key to be released before the next scan.
+        // Wait until the pressed key is released.
+        WaitKeyRelease();
 
+        // Check whether the backspace key (*) was pressed.
         if(key == '*')
         {
+            // Check whether at least one digit has been entered.
             if(count > 0)
-                count--; // Execute this operation as part of the current routine.
+            {
+                // Remove the previously entered digit.
+                count--;
+            }
             else
-                BuzzerBeep(); // Provide an audible indication to the user.
+            {
+                // Generate a buzzer sound if there is no digit to delete.
+                BuzzerBeep();
+            }
         }
+
+        // Check whether the cancel key (C) was pressed.
         else if(key == 'C')
         {
-            return 0; // Return the result to the calling function.
+            // Return 0 to indicate that the user cancelled the operation.
+            return 0;
         }
+
+        // Check whether the pressed key is a numeric digit (0 to 9).
         else if(key >= '0' && key <= '9')
         {
-            digits[count] = key; // Store or update the value required by the current operation.
-            count++; // Execute this operation as part of the current routine.
+            // Accept the digit only if fewer than two digits are entered.
+            if(count < 2)
+            {
+                // Store the entered digit in the current position.
+                digits[count] = key;
+
+                // Increase the digit count after storing the digit.
+                count++;
+            }
+            else
+            {
+                // Generate a buzzer sound if both digit positions are full.
+                BuzzerBeep();
+            }
         }
+
+        // Check whether both digits have been entered.
+        // Any non-numeric key other than * or C confirms the field.
+        else if(count == 2)
+        {
+            // Return 1 to indicate that the current field is completed.
+            return 1;
+        }
+
+        // Handle invalid keys or confirmation attempts before entering two digits.
         else
         {
-            BuzzerBeep(); // Provide an audible indication to the user.
+            // Generate a buzzer sound to indicate an invalid operation.
+            BuzzerBeep();
         }
     }
 }
