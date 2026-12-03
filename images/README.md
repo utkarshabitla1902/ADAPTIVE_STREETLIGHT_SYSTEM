@@ -20,24 +20,22 @@ The system was tested on the LPC2148 ARM7 development board after module integra
 
 Displays the welcome message, real-time clock, LDR value, and streetlight status.
 
-![System Startup and Live Monitoring](System Startup and Live Monitoring.jpeg)
+![System Startup and Live Monitoring](System%20Startup%20and%20Live%20Monitoring.jpeg)
 
 ### ON/OFF Time Configuration
 
 Allows the user to set and save streetlight ON and OFF timings.
 
-![Streetlight ON/OFF Time Configuration](Streetlight ON_OFF Time Configuration.jpeg)
-
+![Streetlight ON/OFF Time Configuration](Streetlight%20ON_OFF%20Time%20Configuration.jpeg)
 
 ### RTC Time Configuration
 
 Allows the user to set and save the RTC hour, minute, and second.
 
-![RTC Time Configuration](RTC Time Configuration.jpeg)
-
+![RTC Time Configuration](RTC%20Time%20Configuration.jpeg)
 
 ### LDR Threshold Configuration
 
 Allows the user to set and save the LDR threshold for automatic streetlight control.
 
-![LDR Threshold Configuration](LDR Threshold Configuration.jpeg)
+![LDR Threshold Configuration](LDR%20Threshold%20Configuration.jpeg)
