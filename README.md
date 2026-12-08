@@ -297,6 +297,9 @@ Project demonstration video will be added to the `videos/` folder.
 - [images/](images/) – Actual project photographs.
 - [videos/](videos/) – Project demonstration video.
 
+## 📁 Project Repository Structure
+
+```text
 ADAPTIVE_STREETLIGHT_SYSTEM/
 │
 ├── README.md
@@ -331,6 +334,9 @@ ADAPTIVE_STREETLIGHT_SYSTEM/
 │
 └── videos/
     └── README.md
+```
+
+Refer to the respective folders for source code, hardware connections, project documentation, simulation screenshots, hardware photographs, and demonstration videos.
 Refer to the respective folders for source code, hardware connections, project documentation, simulation screenshots, hardware photographs and demonstration videos.
 
 ## 🔮 16. Future Improvements
