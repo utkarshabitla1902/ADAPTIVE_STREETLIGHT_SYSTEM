@@ -272,7 +272,6 @@ The following test cases are considered for system validation:
 | Overnight schedule | Streetlight operates across midnight according to the configured schedule |
 | Streetlight output control | LED responds to the automatic control logic |
 
-Actual observations and testing photographs can be added as testing progresses.
 
 ## 📸 14. Project Demonstration and Simulation
 
@@ -288,6 +287,9 @@ This section will include:
 - Testing and demonstration photographs.
 
 Project demonstration video will be added to the `videos/` folder.
+## Hardware Demonstration
+[▶️ Watch Adaptive Streetlight System – Project Demo](demonstartion_video.mp4)
+
 
 ## 📁 15. Repository Contents
 
