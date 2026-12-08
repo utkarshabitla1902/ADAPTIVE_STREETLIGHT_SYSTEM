@@ -271,7 +271,8 @@ The following test cases are considered for system validation:
 | RTC time editing | Updated time is reflected by the RTC |
 | Overnight schedule | Streetlight operates across midnight according to the configured schedule |
 | Streetlight output control | LED responds to the automatic control logic |
-| [images](images/) | Hardware setup, simulation screenshots and hardware testing results |
+
+ [images](images/) | Hardware setup, simulation screenshots and hardware testing results 
 
 ## 📸 14. Project Demonstration and Simulation
 
