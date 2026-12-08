@@ -291,12 +291,14 @@ Project demonstration video will be added to the `videos/` folder.
 
 ## 📁 15. Repository Contents
 
-- [source_code/](source_code/) – Embedded C source and header files.
-- [hardware/](hardware/) – Circuit diagrams and hardware connections.
-- [docs/](docs/) – System architecture and project documentation.
-- [images/](images/) – Actual project photographs.
-- [videos/](videos/) – Project demonstration video.
-
+| Folder / File | Description |
+|---|---|
+| [source_code](source_code/) | Embedded C application and peripheral driver files |
+| [hardware](hardware/) | Hardware connections, component details and circuit diagrams |
+| [docs](docs/) | Project abstract, working principle, user guide and testing documentation |
+| [images](images/) | Hardware setup, simulation screenshots and hardware testing results |
+| [videos](videos/) | Project demonstration video |
+| [README.md](README.md) | Project overview, features, working principle and implementation details |
 ## 📁 Project Repository Structure
 
 ```text
