@@ -297,15 +297,14 @@ Project demonstration video will be added to the `videos/` folder.
 - [images/](images/) – Actual project photographs.
 - [videos/](videos/) – Project demonstration video.
 
-```text
 ADAPTIVE_STREETLIGHT_SYSTEM/
 │
 ├── README.md
 │
 ├── source_code/
-│   ├── Application source files
-│   ├── Peripheral source files
-│   └── Header files
+│   ├── Application Files (.c)
+│   ├── Peripheral Driver Files (.c)
+│   └── Header Files (.h)
 │
 ├── hardware/
 │   ├── README.md
@@ -322,14 +321,16 @@ ADAPTIVE_STREETLIGHT_SYSTEM/
 │   └── testing_and_results.md
 │
 ├── images/
-│   ├── hardware_setup.jpg
-│   ├── lpc2148_board.jpg
-│   ├── board_detail.jpg
-│   └── simulation_screenshot.png
+│   ├── README.md
+│   ├── hardware_setup.jpeg
+│   ├── simulation_screenshots.jpeg
+│   ├── System Startup and Live Monitoring.jpeg
+│   ├── Streetlight ON_OFF Time Configuration.jpeg
+│   ├── RTC Time Configuration.jpeg
+│   └── LDR Threshold Configuration.jpeg
 │
 └── videos/
-```
-
+    └── README.md
 Refer to the respective folders for source code, hardware connections, project documentation, simulation screenshots, hardware photographs and demonstration videos.
 
 ## 🔮 16. Future Improvements
